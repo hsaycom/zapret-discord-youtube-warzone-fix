@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.txt text eol=lf
+*.md text eol=lf
+*.lua text eol=lf
+*.bin binary
+*.dll binary
+*.sys binary
+*.exe binary
